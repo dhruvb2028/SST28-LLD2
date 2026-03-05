@@ -11,7 +11,7 @@ Your job is to refactor it into a **proper, thread-safe, lazy-initialized Single
 
 What you have (Starter)
 - `MetricsRegistry` is *intended* to be global, but:
-  - `getInstance()` can return different objects under concurrency.
+  - `getInstance()` can return different objects under concurrency
   - The constructor is not private.
   - Reflection can create multiple instances.
   - Serialization/deserialization can produce a new instance.
